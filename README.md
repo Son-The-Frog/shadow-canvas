@@ -1,2 +1,3 @@
-# shadow-canvas
-A tiny HTML canvas experiment that simulates dynamic studio lighting and real-time shadow casting.
+# Shadow Canvas
+
+A small project by SON to inspect and render studio shadows dynamically using HTML5 Canvas.
